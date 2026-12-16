@@ -1,0 +1,12 @@
+{
+  "versao": "1.0.0",
+  "apk": "https://github.com/wilyanresendeof/wrnstudios-releases/releases/download/v1.0.0/WRNStudios.apk",
+  "mudancas": {
+    "pt": [
+      "Primeira versão."
+    ],
+    "en": [
+      "First version."
+    ]
+  }
+}

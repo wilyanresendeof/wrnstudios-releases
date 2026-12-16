@@ -1,0 +1,224 @@
+{
+  "_como_editar": "Edite os textos entre aspas. 'pt' = português, 'en' = inglês (se deixar um vazio, o app usa o outro). Datas: AAAA-MM-DD. Capa: link direto do imgbb (.jpg ou .png), pode ficar vazio. A ordem dos itens é a ordem no app: os 3 primeiros aparecem em New Releases. Para remover um item, apague o bloco inteiro (de { até }). Cuidado com as vírgulas entre os blocos.",
+  "links": {
+    "telegram": "t.me/wilyanresende",
+    "discord": "discord.com/users/1077758550081814600"
+  },
+  "noticias": [
+    {
+      "id": 1,
+      "data": "2026-12-15",
+      "imagem": "",
+      "titulo": {
+        "pt": "Bem-vindo ao WRN Studios!",
+        "en": "Welcome to WRN Studios!"
+      },
+      "texto": {
+        "pt": "Aqui você encontra add-ons, texturas e skins criados pela WRNTeam para Minecraft Bedrock. Baixe, importe com um toque e veja as skins em 3D antes de usar.",
+        "en": "Find add-ons, textures and skins made by WRNTeam for Minecraft Bedrock. Download, import with one tap and preview the skins in 3D before using them."
+      }
+    },
+    {
+      "id": 2,
+      "data": "2026-12-15",
+      "imagem": "",
+      "titulo": {
+        "pt": "Skins em 3D",
+        "en": "3D skins"
+      },
+      "texto": {
+        "pt": "Toque em uma skin e gire o modelo em 3D. Os pacotes Ducky e Tyler já estão disponíveis.",
+        "en": "Tap a skin and spin the 3D model. The Ducky and Tyler packs are already available."
+      }
+    }
+  ],
+  "itens": [
+    {
+      "arquivo": "Ducky.mcpack",
+      "categoria": "skins",
+      "nome": {
+        "pt": "Ducky",
+        "en": "Ducky"
+      },
+      "descricao": {
+        "pt": "Pacote com 14 skins do Ducky.",
+        "en": "A pack with 14 Ducky skins."
+      },
+      "versao": "v1.0.0",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/d4MRXsSv/Ducky.png",
+      "cor": "#8E3B6F"
+    },
+    {
+      "arquivo": "Tyler.mcpack",
+      "categoria": "skins",
+      "nome": {
+        "pt": "Tyler",
+        "en": "Tyler"
+      },
+      "descricao": {
+        "pt": "Pacote com 14 skins do Tyler.",
+        "en": "A pack with 14 Tyler skins."
+      },
+      "versao": "v1.0.0",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/q3VnLZQY/Tyler.png",
+      "cor": "#3B4664"
+    },
+    {
+      "arquivo": "AquaVisor_v1.0.3.mcaddon",
+      "categoria": "addons",
+      "nome": {
+        "pt": "AquaVisor",
+        "en": "AquaVisor"
+      },
+      "descricao": {
+        "pt": "Máscara de mergulho e óculos de visão noturna.",
+        "en": "Swimming mask and night vision goggles."
+      },
+      "versao": "v1.0.3",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/5g8xXjqX/Aqua-Visor-v1-0-3.png",
+      "cor": "#12647F"
+    },
+    {
+      "arquivo": "Backpack_v2.8.5.mcaddon",
+      "categoria": "addons",
+      "nome": {
+        "pt": "Mochila",
+        "en": "Backpack"
+      },
+      "descricao": {
+        "pt": "Mochilas em vários estilos, como axolote, gato e capivara.",
+        "en": "Backpacks in many styles, like axolotl, cat and capybara."
+      },
+      "versao": "v2.8.5",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/chznPRXC/Backpack-v2-8-5.png",
+      "cor": "#7A4A24"
+    },
+    {
+      "arquivo": "Block_Duplicator_v1.0.9.mcaddon",
+      "categoria": "addons",
+      "nome": {
+        "pt": "Duplicador de Blocos",
+        "en": "Block Duplicator"
+      },
+      "descricao": {
+        "pt": "Adiciona o Duplicador de Blocos ao jogo.",
+        "en": "Adds the Block Duplicator to the game."
+      },
+      "versao": "v1.0.9",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/kVvLgDSx/Block-Duplicator-v1-0-9.png",
+      "cor": "#0D464C"
+    },
+    {
+      "arquivo": "Dynamic_Lighting_v1.1.mcaddon",
+      "categoria": "addons",
+      "nome": {
+        "pt": "Iluminação Dinâmica",
+        "en": "Dynamic Lighting"
+      },
+      "descricao": {
+        "pt": "Adiciona iluminação dinâmica ao jogo.",
+        "en": "Adds dynamic lighting to the game."
+      },
+      "versao": "v1.1.0",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/3mJQdJmb/Dynamic-Lighting-v1-1.png",
+      "cor": "#3A3150"
+    },
+    {
+      "arquivo": "X-Ray_Goggles_v1.2.1.mcaddon",
+      "categoria": "addons",
+      "nome": {
+        "pt": "Óculos de Raio-X",
+        "en": "X-Ray Goggles"
+      },
+      "descricao": {
+        "pt": "Óculos de raio-X com melhorias de diamante, esmeralda, ouro, ferro, redstone e lápis-lazúli.",
+        "en": "X-ray goggles with diamond, emerald, gold, iron, redstone and lapis upgrades."
+      },
+      "versao": "v1.2.1",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/S73kZ8KK/X-Ray-Goggles-v1-2-1.png",
+      "cor": "#222630"
+    },
+    {
+      "arquivo": "Dark_UI_v1.6.mcpack",
+      "categoria": "textures",
+      "nome": {
+        "pt": "Interface Escura",
+        "en": "Dark UI"
+      },
+      "descricao": {
+        "pt": "Uma interface escura para o Minecraft.",
+        "en": "A dark interface for Minecraft."
+      },
+      "versao": "v1.6.0",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/95pN1Xn/Dark-UI-v1-6.png",
+      "cor": "#2B2B33"
+    },
+    {
+      "arquivo": "Dark_UI_32x_v1.6.mcpack",
+      "categoria": "textures",
+      "nome": {
+        "pt": "Interface Escura 32x",
+        "en": "Dark UI 32x"
+      },
+      "descricao": {
+        "pt": "Versão 32x da Interface Escura.",
+        "en": "The 32x version of Dark UI."
+      },
+      "versao": "v1.6.0",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/1fJT7jcR/Dark-UI-32x-v1-6.png",
+      "cor": "#0E2A48"
+    },
+    {
+      "arquivo": "Better_Sounds_v1.0.11.mcpack",
+      "categoria": "textures",
+      "nome": {
+        "pt": "Sons Melhores",
+        "en": "Better Sounds"
+      },
+      "descricao": {
+        "pt": "Sons melhorados para o jogo.",
+        "en": "Improved sounds for the game."
+      },
+      "versao": "v1.0.11",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/hFvM6d3K/Better-Sounds-v1-0-11.png",
+      "cor": "#22603A"
+    },
+    {
+      "arquivo": "Realistic_Sky_v1.0.2.mcpack",
+      "categoria": "textures",
+      "nome": {
+        "pt": "Céu Realista",
+        "en": "Realistic Sky"
+      },
+      "descricao": {
+        "pt": "Um céu realista para o seu mundo.",
+        "en": "A realistic sky for your world."
+      },
+      "versao": "v1.0.2",
+      "data": "2026-12-15",
+      "atualizado": "2026-12-15",
+      "capa": "https://i.ibb.co/d0vmkKYF/Realistic-Sky-v1-0-2.png",
+      "cor": "#2E78DC"
+    }
+  ]
+}

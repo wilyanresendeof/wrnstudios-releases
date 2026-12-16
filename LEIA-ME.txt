@@ -1,0 +1,11 @@
+REPOSITORIO PUBLICO DO WRN STUDIOS (o app le estes arquivos)
+
+conteudo.json   textos, links, noticias e lista de pacotes (editar aqui NAO exige novo APK)
+versao.json     versao mais recente do app + link do APK + o que mudou
+packs/          os arquivos .mcpack / .mcaddon (nome igual ao campo "arquivo")
+icons/          icone de cada pacote: mesmo nome do pacote, mas .png
+                (ex.: packs/Ducky.mcpack -> icons/Ducky.png; e o pack_icon.png de dentro do pacote)
+
+NOVO PACOTE: coloque o arquivo em packs/, o icone em icons/ e um bloco novo em conteudo.json.
+NOVA VERSAO DO APP: veja o LEIA-ME do projeto.
+O GitHub demora ate ~5 minutos para mostrar arquivos novos ao app.
