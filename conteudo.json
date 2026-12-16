@@ -1,5 +1,5 @@
 {
-  "_como_editar": "Edite os textos entre aspas. 'pt' = português, 'en' = inglês (se deixar um vazio, o app usa o outro). Datas: AAAA-MM-DD. Capa: link direto do imgbb (.jpg ou .png), pode ficar vazio. A ordem dos itens é a ordem no app: os 3 primeiros aparecem em New Releases. Para remover um item, apague o bloco inteiro (de { até }). Cuidado com as vírgulas entre os blocos.",
+  "_como_editar": "Edite os textos entre aspas. 'pt' = português, 'en' = inglês (se deixar um vazio, o app usa o outro). Datas: AAAA-MM-DD (data = upload, atualizado = última alteração). Capa: link direto do imgbb (.jpg ou .png), pode ficar vazio. 'autor' é opcional (padrão: WRN Studios). A ordem dos itens é a ordem no app: os 3 primeiros aparecem em New Releases. Para remover um item, apague o bloco inteiro (de { até }). Cuidado com as vírgulas entre os blocos.",
   "links": {
     "telegram": "t.me/wilyanresende",
     "discord": "discord.com/users/1077758550081814600"
@@ -7,8 +7,8 @@
   "noticias": [
     {
       "id": 1,
-      "data": "2026-12-15",
-      "imagem": "",
+      "data": "2026-12-16",
+      "imagem": "https://i.ibb.co/Rkk868BG/news1-welcome.jpg",
       "titulo": {
         "pt": "Bem-vindo ao WRN Studios!",
         "en": "Welcome to WRN Studios!"
@@ -20,8 +20,8 @@
     },
     {
       "id": 2,
-      "data": "2026-12-15",
-      "imagem": "",
+      "data": "2026-12-16",
+      "imagem": "https://i.ibb.co/0pnRyZtX/news2-3d.jpg",
       "titulo": {
         "pt": "Skins em 3D",
         "en": "3D skins"
@@ -45,9 +45,9 @@
         "en": "A pack with 14 Ducky skins."
       },
       "versao": "v1.0.0",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/d4MRXsSv/Ducky.png",
+      "data": "2026-11-17",
+      "atualizado": "2026-11-16",
+      "capa": "https://i.ibb.co/3yPdY2pW/Ducky.jpg",
       "cor": "#8E3B6F"
     },
     {
@@ -62,9 +62,9 @@
         "en": "A pack with 14 Tyler skins."
       },
       "versao": "v1.0.0",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/q3VnLZQY/Tyler.png",
+      "data": "2026-10-10",
+      "atualizado": "2026-10-10",
+      "capa": "https://i.ibb.co/HTLTkMY5/Tyler.jpg",
       "cor": "#3B4664"
     },
     {
@@ -75,13 +75,13 @@
         "en": "AquaVisor"
       },
       "descricao": {
-        "pt": "Máscara de mergulho e óculos de visão noturna.",
-        "en": "Swimming mask and night vision goggles."
+        "pt": "Mergulhe nas profundezas e enfrente as sombras com o complemento que transformará sua experiência no Minecraft Bedrock! Com óculos de visão noturna e uma roupa de mergulho, você estará preparado para qualquer desafio, seja na escuridão ou debaixo d'água.",
+        "en": "Dive into the depths and face the shadows with the add-on that will transform your Minecraft Bedrock experience! With night vision goggles and a diving suit, you'll be ready for any challenge, whether in the dark or underwater."
       },
       "versao": "v1.0.3",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/5g8xXjqX/Aqua-Visor-v1-0-3.png",
+      "data": "2026-10-03",
+      "atualizado": "2026-10-03",
+      "capa": "https://i.ibb.co/1tZhF93g/Aqua-Visor-v1-0-3.jpg",
       "cor": "#12647F"
     },
     {
@@ -92,13 +92,13 @@
         "en": "Backpack"
       },
       "descricao": {
-        "pt": "Mochilas em vários estilos, como axolote, gato e capivara.",
-        "en": "Backpacks in many styles, like axolotl, cat and capybara."
+        "pt": "Muitas mochilas, com muitos compartimentos, compatibilidade com outros complementos e diversos benefícios extras.",
+        "en": "Many backpacks with many compartments, compatibility with other add-ons and plenty of extra perks."
       },
       "versao": "v2.8.5",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/chznPRXC/Backpack-v2-8-5.png",
+      "data": "2026-10-03",
+      "atualizado": "2026-10-03",
+      "capa": "https://i.ibb.co/Vp0rYS2S/Backpack-v2-8-5.jpg",
       "cor": "#7A4A24"
     },
     {
@@ -109,13 +109,13 @@
         "en": "Block Duplicator"
       },
       "descricao": {
-        "pt": "Adiciona o Duplicador de Blocos ao jogo.",
-        "en": "Adds the Block Duplicator to the game."
+        "pt": "Você pode duplicar minérios, blocos, itens e muito mais! Com este complemento, é possível duplicar mais de 600 blocos e itens; assim, você não precisa criar farms ou coletar recursos, já que pode simplesmente duplicá-los usando o Duplicador de Blocos.",
+        "en": "You can duplicate ores, blocks, items and more! With this add-on, you can duplicate over 600 blocks and items, so you don't need to build farms or gather resources: just duplicate them with the Block Duplicator."
       },
       "versao": "v1.0.9",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/kVvLgDSx/Block-Duplicator-v1-0-9.png",
+      "data": "2026-11-23",
+      "atualizado": "2026-11-23",
+      "capa": "https://i.ibb.co/SwCsdym6/Block-Duplicator-v1-0-9.jpg",
       "cor": "#0D464C"
     },
     {
@@ -126,13 +126,13 @@
         "en": "Dynamic Lighting"
       },
       "descricao": {
-        "pt": "Adiciona iluminação dinâmica ao jogo.",
-        "en": "Adds dynamic lighting to the game."
+        "pt": "Experimente a iluminação dinâmica ao estilo Java, com suporte completo para a mão esquerda! Carregue fontes de luz em qualquer uma das mãos e ilumine o ambiente ao seu redor por onde você passar.",
+        "en": "Experience Java-style dynamic lighting, with full left-hand support! Carry light sources in either hand and light up the area around you wherever you go."
       },
       "versao": "v1.1.0",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/3mJQdJmb/Dynamic-Lighting-v1-1.png",
+      "data": "2026-11-19",
+      "atualizado": "2026-11-19",
+      "capa": "https://i.ibb.co/v6QLjZwX/Dynamic-Lighting-v1-1.jpg",
       "cor": "#3A3150"
     },
     {
@@ -143,13 +143,13 @@
         "en": "X-Ray Goggles"
       },
       "descricao": {
-        "pt": "Óculos de raio-X com melhorias de diamante, esmeralda, ouro, ferro, redstone e lápis-lazúli.",
-        "en": "X-ray goggles with diamond, emerald, gold, iron, redstone and lapis upgrades."
+        "pt": "Crie seus Óculos de Raio-X para conseguir ver o que quiser! Ative ou desative diferentes melhorias em tempo real para enxergar minérios, baús, geradores de criaturas e entidades — incluindo outros jogadores — ao seu redor, através das paredes!",
+        "en": "Craft your X-Ray Goggles and see whatever you want! Toggle different upgrades in real time to see ores, chests, mob spawners and entities, including other players, around you, through walls!"
       },
       "versao": "v1.2.1",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/S73kZ8KK/X-Ray-Goggles-v1-2-1.png",
+      "data": "2026-10-03",
+      "atualizado": "2026-10-03",
+      "capa": "https://i.ibb.co/1G33z8rp/X-Ray-Goggles-v1-2-1.jpg",
       "cor": "#222630"
     },
     {
@@ -160,13 +160,13 @@
         "en": "Dark UI"
       },
       "descricao": {
-        "pt": "Uma interface escura para o Minecraft.",
-        "en": "A dark interface for Minecraft."
+        "pt": "Deixa a interface padrão do Minecraft com um visual mais escuro!",
+        "en": "Gives the default Minecraft interface a darker look!"
       },
       "versao": "v1.6.0",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/95pN1Xn/Dark-UI-v1-6.png",
+      "data": "2026-12-09",
+      "atualizado": "2026-12-09",
+      "capa": "https://i.ibb.co/0pHLj1L9/Dark-UI-v1-6.jpg",
       "cor": "#2B2B33"
     },
     {
@@ -177,13 +177,13 @@
         "en": "Dark UI 32x"
       },
       "descricao": {
-        "pt": "Versão 32x da Interface Escura.",
-        "en": "The 32x version of Dark UI."
+        "pt": "A versão em alta resolução (32x) da Interface Escura, com texturas da interface, dos blocos, dos itens e das criaturas em 32x.",
+        "en": "The high-resolution (32x) version of Dark UI, with interface, block, item and mob textures at 32x."
       },
       "versao": "v1.6.0",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/1fJT7jcR/Dark-UI-32x-v1-6.png",
+      "data": "2026-12-12",
+      "atualizado": "2026-12-12",
+      "capa": "https://i.ibb.co/HfTLjQfp/Dark-UI-32x-v1-6.jpg",
       "cor": "#0E2A48"
     },
     {
@@ -194,13 +194,13 @@
         "en": "Better Sounds"
       },
       "descricao": {
-        "pt": "Sons melhorados para o jogo.",
-        "en": "Improved sounds for the game."
+        "pt": "Você já quis que os sons do Minecraft fossem mais variados ou, quem sabe, melhores? Se sim, então este pacote é para você! Ele substitui a maioria dos sons dos blocos por outros melhores.",
+        "en": "Ever wished Minecraft's sounds were more varied, or maybe just better? Then this pack is for you! It replaces most block sounds with better ones."
       },
       "versao": "v1.0.11",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/hFvM6d3K/Better-Sounds-v1-0-11.png",
+      "data": "2026-10-03",
+      "atualizado": "2026-10-03",
+      "capa": "https://i.ibb.co/VYfTP1X3/Better-Sounds-v1-0-11.jpg",
       "cor": "#22603A"
     },
     {
@@ -211,13 +211,13 @@
         "en": "Realistic Sky"
       },
       "descricao": {
-        "pt": "Um céu realista para o seu mundo.",
-        "en": "A realistic sky for your world."
+        "pt": "Deixa o céu do Minecraft mais realista, com um novo céu em 360°, neblina e partículas.",
+        "en": "Makes the Minecraft sky more realistic, with a new 360° skybox, fog and particles."
       },
       "versao": "v1.0.2",
-      "data": "2026-12-15",
-      "atualizado": "2026-12-15",
-      "capa": "https://i.ibb.co/d0vmkKYF/Realistic-Sky-v1-0-2.png",
+      "data": "2026-10-03",
+      "atualizado": "2026-10-03",
+      "capa": "https://i.ibb.co/DHff8mLb/Realistic-Sky-v1-0-2.jpg",
       "cor": "#2E78DC"
     }
   ]
