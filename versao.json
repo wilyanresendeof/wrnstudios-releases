@@ -1,8 +1,8 @@
 {
   "versao": "1.0.3",
-  "apk": "https://github.com/wilyanresendeof/wrnstudios-releases/releases/download/v1.0.2/WRNStudios.apk",
+  "apk": "https://github.com/wilyanresendeof/wrnstudios-releases/releases/download/v1.0.3/WRNStudios.apk",
   "mudancas": {
-    "pt": ["Teste do atualizador."],
-    "en": ["Updater test."]
+    "pt": ["Atualizações do conteúdo aparecem mais rápido.", "Melhorias internas."],
+    "en": ["Content updates now show up faster.", "Internal improvements."]
   }
 }
