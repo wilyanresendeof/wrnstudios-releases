@@ -1,5 +1,5 @@
 {
-  "versao": "1.0.2",
+  "versao": "1.0.3",
   "apk": "https://github.com/wilyanresendeof/wrnstudios-releases/releases/download/v1.0.2/WRNStudios.apk",
   "mudancas": {
     "pt": ["Teste do atualizador."],
